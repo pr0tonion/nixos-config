@@ -28,7 +28,8 @@
     gcc # node-gyp needs a C/C++ compiler for native modules
     gnumake # ditto (react-native-nitro-modules builds native code)
     pkg-config # ditto
-    vscode-fhs
+    # From unstable: 26.05's vscode 1.144 patchPhase still rm's the old @vscode/ripgrep path and fails
+    pkgs-unstable.vscode-fhs
 
     # Plasma tiling window manager (enable in System Settings -> KWin Scripts)
     kdePackages.krohnkite
