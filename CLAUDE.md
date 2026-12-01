@@ -49,7 +49,7 @@ Each module is self-contained and opens its own firewall ports.
 - `users.nix` — server `admin` + `media`/`vpn`/`monitoring` system users; `/srv/media` tree via `systemd.tmpfiles`
 - `services/` — one file per service (plex, media-automation, torrent, vpn, dashboard, monitoring)
 - `maintenance/cleanup.nix` — scheduled nix GC and media cleanup timers
-- `desktop/` — home-computer-only modules: `users.nix` (desktop admin), `gpu.nix`, `audio.nix`, `bluetooth.nix`, `fonts.nix`, `plasma.nix`, `applications.nix`
+- `desktop/` — home-computer-only modules: `users.nix` (desktop admin), `gpu.nix`, `audio.nix`, `bluetooth.nix`, `fonts.nix`, `plasma.nix`, `applications.nix`, `development.nix` (IntelliJ, DBeaver, k3d/kubectl/helm, kcat)
 
 ### Home Manager
 Two profiles, one per use case:

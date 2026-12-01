@@ -97,6 +97,7 @@
             ./modules/desktop/fonts.nix
             ./modules/desktop/plasma.nix
             ./modules/desktop/applications.nix
+            ./modules/desktop/development.nix
 
             # Home Manager integration
             home-manager.nixosModules.home-manager
