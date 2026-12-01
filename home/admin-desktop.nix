@@ -172,6 +172,10 @@
     "56e530b9-722a-4f99-8d94-352c737b142a";
   programs.plasma.configFile."kwinrc"."Desktops"."Id_4".value =
     "09a65991-e104-41fb-a2e1-b445b87876b9";
+  # Krohnkite defaults tiled windows to the "Bottom" layer (keepBelow), so they
+  # can never be raised above a fullscreen window, even when focused.
+  # 1 = Normal layer: focused windows stack above fullscreen games/videos.
+  programs.plasma.configFile."kwinrc"."Script-krohnkite"."tiledWindowsLayer".value = 1;
   programs.plasma.configFile."kcminputrc"."Keyboard"."NumLock".value = 0;
   programs.plasma.configFile."plasmaparc"."General"."AudioFeedback".value = false;
 
