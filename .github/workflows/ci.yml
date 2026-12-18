@@ -119,7 +119,7 @@ jobs:
 
       - name: Comment package diff on PR
         if: env.PR != '' && github.actor != 'dependabot[bot]' && hashFiles('diff.md') != ''
-        uses: marocchino/sticky-pull-request-comment@v3.0.5
+        uses: marocchino/sticky-pull-request-comment@v4.0.2
         with:
           header: package-diff
           number: ${{ env.PR }}
